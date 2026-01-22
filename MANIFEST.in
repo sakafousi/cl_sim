@@ -1,0 +1,8 @@
+# Include data files in source distribution
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+recursive-include data *.xlsx
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
