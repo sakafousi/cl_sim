@@ -20,7 +20,7 @@ QUAL_PNG = OUTPUT_DIR / "ucl_qualification_odds.png"
 HIST_DIR = OUTPUT_DIR / "histograms"
 
 # Simulation parameters
-N_SIMS = 500000  # Number of Monte Carlo simulations
+N_SIMS = 50000  # Number of Monte Carlo simulations
 RNG_SEED = 42  # Random number generator seed
 
 # Goal difference margin probabilities
